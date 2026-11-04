@@ -1,0 +1,31 @@
+company,plan,lowest_published_rate,currency,unit,what_the_rate_needs,pay_as_you_go_rate,phone_line,billing,source_url,region,checked_on
+Voice Infra (Mirai Minds),T1,1,INR,per answered minute,"₹1,00,000 monthly commitment","5 (T5, line and insights included)",₹0.30/min on T1; included on T3 and T5,10-second blocks; missed calls free,https://voice.miraiminds.co/pricing,India,2026-11-04
+Raya,Voice agents,1,INR,per connected minute,"minimum monthly commitment, amount not published",not published,included,per connected minute,https://getraya.app/pricing,India,2026-11-04
+Tellco AI,Pro,1.8,INR,per minute,"8,000 minutes a month (commit); Enterprise from ₹1.20 on a custom annual contract",2.50 (Starter),not stated,not stated,https://tellco.ai/pricing,India,2026-11-04
+TaskVox,Basic voice,2,INR,per minute,"one-time recharge of ₹10,001 to ₹50,000","2 to 4, by recharge size",included,only answered calls charged,https://taskvox.in/pricing,India,2026-11-04
+Sarvam AI,"Voice Agents, Business",3,INR,per minute,"₹1,99,999 minimum subscription",3.50,"₹0.20 per 30 seconds, or bring your own free",phone line in 30-second pulses,https://docs.sarvam.ai/voice-agents/pricing,India,2026-11-04
+Voizematic,Standard,3,INR,per minute,"monthly usage above 1,00,000 minutes","4 (3.50 past 10,000 minutes)",not stated; Indian number ₹199/month,not stated,https://voizematic.ai/pricing,India,2026-11-04
+Tabbly,Enterprise Volumes,3,INR,per minute,"large committed volumes, size not published",4.50,not stated,by the second,https://www.tabbly.io/pricing,India,2026-11-04
+CallMissed,Standard,4,INR,per minute,none,4,separate,30-second minimum per call; unconnected calls free,https://callmissed.com/pricing,India,2026-11-04
+Outpero,Standard,5,INR,per connected minute,none,5,business number ₹649/month,per connected minute,https://outpero.com/pricing,India,2026-11-04
+Ringg AI,Pay as you go,6,INR,per connected minute,none,6,included; number ₹499/month,per connected minute,https://www.ringg.ai/pricing,India,2026-11-04
+OyeHello,Voice calls,6,INR,per started minute,none,6,number ₹499/month,per started minute,https://oyehello.ai/pricing/,India,2026-11-04
+Voni AI,Pay as you go,6,INR,per minute,none,6,virtual number included,talk time only; part minutes pro rata,https://voniaicall.com/pricing,India,2026-11-04
+Bolna,Pay as you go,0.06,USD,per minute (shown as ₹5.52),prepaid credit; 4.51¢ on larger top-ups,0.06 USD,telephony and platform fee added per minute,not stated,https://www.bolna.ai/pricing,India,2026-11-04
+Smallest.ai,"Atoms, pay as you go",0.09,USD,per minute ($0.09 to $0.21 by model),Enterprise 'as low as $0.05' custom,0.09 to 0.21 USD,phone number $10/month,not stated,https://smallest.ai/pricing/agents,India,2026-11-04
+Vapi,Hosting,0.05,USD,per minute,none,0.05 USD + models at cost,carrier extra,not stated,https://vapi.ai/pricing,Global,2026-11-04
+Retell AI,Pay as you go,0.07,USD,per minute ($0.07 to $0.31),none,0.07 to 0.31 USD,depends on setup,not stated,https://www.retellai.com/pricing,Global,2026-11-04
+Bland AI,Build,0.12,USD,per minute,"$299 platform fee a month (Start: $0.14, no fee)",0.14 USD,"billed separately, own carrier or theirs at cost",not stated,https://www.bland.ai/pricing,Global,2026-11-04
+ElevenLabs Agents,Additional minutes,0.08,USD,per minute,plans from $6 a month with 75 minutes,0.08 USD,LLM and telephony at cost,not stated,https://elevenlabs.io/pricing/agents,Global,2026-11-04
+Deepgram,"Voice Agent API, Standard",0.075,USD,per minute,none,0.075 USD,not mentioned,not stated,https://deepgram.com/pricing,Global,2026-11-04
+Cartesia,Agents,0.03,USD,per minute (shown as cut from $0.06),plan,0.03 USD,$0.014/min on a Cartesia number; LLM separate,not stated,https://cartesia.ai/pricing,Global,2026-11-04
+Plivo,AI Agents,0.03,USD,per minute,none,0.03 USD,telephony extra,not stated,https://www.plivo.com/ai-voice-agents/,Global,2026-11-04
+Gnani.ai,,,,,no per-minute price on the pages read; quoted after a sales call,,,,,India,2026-11-04
+Exotel,,,,,no per-minute price on the pages read; quoted after a sales call,,,,,India,2026-11-04
+Ozonetel,,,,,no per-minute price on the pages read; quoted after a sales call,,,,,India,2026-11-04
+Haptik,,,,,no per-minute price on the pages read; quoted after a sales call,,,,,India,2026-11-04
+Yellow.ai,,,,,no per-minute price on the pages read; quoted after a sales call,,,,,India,2026-11-04
+SquadStack,,,,,no per-minute price on the pages read; quoted after a sales call,,,,,India,2026-11-04
+MyOperator,,,,,no per-minute price on the pages read; quoted after a sales call,,,,,India,2026-11-04
+Convin,,,,,no per-minute price on the pages read; quoted after a sales call,,,,,India,2026-11-04
+Synthflow,,,,,no per-minute price on the pages read; quoted after a sales call,,,,,Global,2026-11-04
