@@ -17,7 +17,7 @@ Prices exclude GST. Currency as published.
 
 | Company | Lowest published rate | What that rate needs | Phone line |
 | --- | --- | --- | --- |
-| Voice Infra (Mirai Minds) | ₹1/min, T1 | ₹1,00,000 monthly commitment | ₹0.30/min on T1; included on T3 (₹3) and T5 (₹5, pay as you go) |
+| Voice Infra (Mirai Minds) | ₹1/min, T1 | ₹1,50,000 monthly commitment | ₹0.30/min on T1; included on T3 (₹3) and T5 (₹5, pay as you go) |
 | Raya | ₹1/min | Monthly commitment, amount not published | Included |
 | Tellco AI | ₹1.80/min, Pro | 8,000 minutes a month (commit) | Not stated |
 | TaskVox | ₹2/min | One-time recharge of ₹10,001 to ₹50,000 | Included |
