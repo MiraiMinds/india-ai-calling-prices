@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "AI calling prices in India"
+abstract: "Every per-minute price India's AI calling (voice agent) companies publish, copied from each company's own pricing page, with the URL and the date read."
+authors:
+  - name: "Mirai Minds"
+    website: "https://voice.miraiminds.co"
+repository-code: "https://github.com/MiraiMinds/india-ai-calling-prices"
+url: "https://voice.miraiminds.co/guides/ai-voice-agent-pricing-india"
+license: CC-BY-4.0
+date-released: "2026-12-01"
+keywords:
+  - ai calling
+  - ai voice agents
+  - pricing
+  - india
+  - open data
