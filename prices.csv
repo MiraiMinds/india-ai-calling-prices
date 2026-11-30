@@ -1,5 +1,5 @@
 company,plan,lowest_published_rate,currency,unit,what_the_rate_needs,pay_as_you_go_rate,phone_line,billing,source_url,region,checked_on
-Voice Infra (Mirai Minds),T1,1,INR,per answered minute,"₹1,00,000 monthly commitment","5 (T5, line and insights included)",₹0.30/min on T1; included on T3 and T5,10-second blocks; missed calls free,https://voice.miraiminds.co/pricing,India,2026-11-04
+Voice Infra (Mirai Minds),T1,1,INR,per answered minute,"₹1,50,000 monthly commitment","5 (T5, line and insights included)",₹0.30/min on T1; included on T3 and T5,10-second blocks; missed calls free,https://voice.miraiminds.co/pricing,India,2026-11-04
 Raya,Voice agents,1,INR,per connected minute,"minimum monthly commitment, amount not published",not published,included,per connected minute,https://getraya.app/pricing,India,2026-11-04
 Tellco AI,Pro,1.8,INR,per minute,"8,000 minutes a month (commit); Enterprise from ₹1.20 on a custom annual contract",2.50 (Starter),not stated,not stated,https://tellco.ai/pricing,India,2026-11-04
 TaskVox,Basic voice,2,INR,per minute,"one-time recharge of ₹10,001 to ₹50,000","2 to 4, by recharge size",included,only answered calls charged,https://taskvox.in/pricing,India,2026-11-04
