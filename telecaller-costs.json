@@ -1,0 +1,152 @@
+[
+  {
+    "item": "Average telecaller salary",
+    "scope": "India",
+    "figure": "17600",
+    "unit": "INR per month",
+    "quote": "The average salary for a Telecaller in India is ₹2.1 Lakhs per year (₹17.6k per month). Based on 23.8k salaries · Updated: 30 Nov 2026",
+    "source_url": "https://www.ambitionbox.com/profile/telecaller-salary",
+    "read_on": "2026-12-01",
+    "kind": "salary site, employee-reported"
+  },
+  {
+    "item": "Average telemarketer salary",
+    "scope": "India",
+    "figure": "16205",
+    "unit": "INR per month",
+    "quote": "The average salary for a telemarketer is ₹16,205 per month in India. 1k salaries reported, updated at 28 May 2026",
+    "source_url": "https://in.indeed.com/career/telemarketer/salaries",
+    "read_on": "2026-12-01",
+    "kind": "salary site"
+  },
+  {
+    "item": "Average caller salary (Indeed redirects telecaller to caller)",
+    "scope": "India",
+    "figure": "16407",
+    "unit": "INR per month",
+    "quote": "The average salary for a caller is ₹16,407 per month in India. 1.3k salaries reported, updated at 18 November 2026",
+    "source_url": "https://in.indeed.com/career/caller/salaries",
+    "read_on": "2026-12-01",
+    "kind": "salary site"
+  },
+  {
+    "item": "Telecaller pay rate",
+    "scope": "India",
+    "figure": "21974",
+    "unit": "INR per month",
+    "quote": "as of 25 November 2026 ... pay rate is ₹21,974 per month",
+    "source_url": "https://in.jooble.org/salary/telecaller",
+    "read_on": "2026-12-02",
+    "kind": "job-listing aggregate"
+  },
+  {
+    "item": "Employer EPF contribution",
+    "scope": "India",
+    "figure": "12",
+    "unit": "percent of wages up to ₹15,000 a month",
+    "quote": "PRESENT RATES OF CONTRIBUTION ... EPS 8.33% ... The contributions are payable on maximum wage ceiling of Rs. 15000/-",
+    "source_url": "https://www.epfo.gov.in/wp-content/themes/epfo-child/assets/pdfs/ContributionRate.pdf",
+    "read_on": "2026-12-01",
+    "kind": "official"
+  },
+  {
+    "item": "EDLI",
+    "scope": "India",
+    "figure": "0.5",
+    "unit": "percent of wages",
+    "quote": "EDLI 0.5%",
+    "source_url": "https://www.epfo.gov.in/wp-content/themes/epfo-child/assets/pdfs/ContributionRate.pdf",
+    "read_on": "2026-12-01",
+    "kind": "official"
+  },
+  {
+    "item": "EPF admin charge",
+    "scope": "India",
+    "figure": "0.5",
+    "unit": "percent of wages, minimum ₹500 a month",
+    "quote": "0.50% [w.e.f. 01-06-2018] ... a minimum of Rs 500/- is payable",
+    "source_url": "https://www.epfo.gov.in/wp-content/themes/epfo-child/assets/pdfs/ContributionRate.pdf",
+    "read_on": "2026-12-01",
+    "kind": "official"
+  },
+  {
+    "item": "Employer ESI contribution",
+    "scope": "India",
+    "figure": "3.25",
+    "unit": "percent of wages, for employees earning up to ₹21,000 a month",
+    "quote": "employer's is 3.25% of the wages paid/payable ... wage limit for coverage ... Rs.21,000/- per month",
+    "source_url": "https://esic.gov.in/contribution",
+    "read_on": "2026-12-01",
+    "kind": "official"
+  },
+  {
+    "item": "Statutory minimum bonus (Code on Wages, 2019, s.26)",
+    "scope": "India",
+    "figure": "8.33",
+    "unit": "percent of wages a year, up to 20%",
+    "quote": "an annual minimum bonus calculated at the rate of eight and one-third per cent. of the wages earned by the employee or one hundred rupees, whichever is higher",
+    "source_url": "https://mahakamgar.maharashtra.gov.in/Site/Upload/PDF/Code-on-wages-2019.pdf",
+    "read_on": "2026-12-01",
+    "kind": "official"
+  },
+  {
+    "item": "Minimum wage, clerical (non-matriculate)",
+    "scope": "Delhi",
+    "figure": "20371",
+    "unit": "INR per month",
+    "quote": "Rates from 01.04.2025: 19929 + DA 442 = 20371",
+    "source_url": "https://labour.delhi.gov.in/sites/default/files/Labour/generic_multiple_files/da15april2025.pdf",
+    "read_on": "2026-12-01",
+    "kind": "official; no later order listed on the official page"
+  },
+  {
+    "item": "Minimum wage, clerical (graduate)",
+    "scope": "Delhi",
+    "figure": "24356",
+    "unit": "INR per month",
+    "quote": "23836 + 520 = 24356",
+    "source_url": "https://labour.delhi.gov.in/sites/default/files/Labour/generic_multiple_files/da15april2025.pdf",
+    "read_on": "2026-12-01",
+    "kind": "official"
+  },
+  {
+    "item": "Minimum wage, shops and commercial establishments, Zone 1 semi-skilled",
+    "scope": "Karnataka (Greater Bengaluru)",
+    "figure": "25714.07",
+    "unit": "INR per month",
+    "quote": "Annexure-4 Zone-1 semi-skilled ₹989.00 a day / ₹25,714.07 a month (final notification 22.05.2026)",
+    "source_url": "https://karmikaspandana.karnataka.gov.in/uploads/media_to_upload1780292271.pdf",
+    "read_on": "2026-12-02",
+    "kind": "official; law firms report a legal challenge"
+  },
+  {
+    "item": "Minimum wage, shops and commercial establishments, Zone 3 unskilled to Zone 1 skilled",
+    "scope": "Maharashtra",
+    "figure": "12728 to 15532",
+    "unit": "INR per month",
+    "quote": "1 Jan to 30 Jun 2026: 12,728 (Zone 3 unskilled) to 15,532 (Zone 1 skilled)",
+    "source_url": "https://mahakamgar.maharashtra.gov.in/Upload/PDF/Dearness-Allowance-Jan-26-to-June-26.pdf",
+    "read_on": "2026-12-01",
+    "kind": "official; July–December 2026 not yet posted"
+  },
+  {
+    "item": "Dialler seat, Smartflo Lite",
+    "scope": "Tata Tele Business",
+    "figure": "950",
+    "unit": "INR per licence per month, plus ₹5,000 one-time, 3-month minimum",
+    "quote": "One Time Cost ₹5,000 Monthly Rental ₹950 Per-License",
+    "source_url": "https://www.tatatelebusiness.com/features/smartflo-call-center-solutions/",
+    "read_on": "2026-12-02",
+    "kind": "vendor price list"
+  },
+  {
+    "item": "Dialler seat, inbound and outbound contact center",
+    "scope": "Knowlarity",
+    "figure": "3499",
+    "unit": "INR per month",
+    "quote": "Inbound & Outbound Contact Center Rs 3499 /monthly",
+    "source_url": "https://www.knowlarity.com/pricing/voice",
+    "read_on": "2026-12-02",
+    "kind": "vendor price list"
+  }
+]
