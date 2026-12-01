@@ -90,6 +90,7 @@ Unchanged on the re-read: Raya ₹1 (the commitment is still not published), Tas
   - `region` is `India` for the India table and `Global` for the dollar platforms. Some `company` values keep their 4 November names (Sarvam AI, Plivo, Smallest.ai, Deepgram, Cartesia); the product is in `plan`.
   - An empty cell (`null` in the JSON) means our read did not find it on the company's pages.
 - The same data as a readable page: [AI voice agent pricing in India](https://voice.miraiminds.co/guides/ai-voice-agent-pricing-india).
+- The platforms, speech models, datasets, telephony and TRAI rules behind these prices, each sourced and dated: [Awesome Voice AI India](https://github.com/MiraiMinds/awesome-voice-ai-india).
 
 ## Method
 
